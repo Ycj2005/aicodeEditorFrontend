@@ -16,7 +16,7 @@ export default function LiveUI({ code }: { code: string }) {
   const wrapped = buildPreviewCode(code);
 
   return (
-    <div style={{ height: "100%", background: "#0f172a", padding: 10 }}>
+    <div style={{ height: "100%", background: "#fff", padding: 10 }}>
       <LiveProvider
         code={wrapped}
         scope={{

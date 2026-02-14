@@ -85,7 +85,7 @@ export default function Page() {
         <div className="input-container">
           <div className="brand">
             <div className="brand-icon" />
-            <span>NextGen AI</span>
+            <span>AshleyEditor</span>
           </div>
           <div className="prompt-area">
             <textarea
